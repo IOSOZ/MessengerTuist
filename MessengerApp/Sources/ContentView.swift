@@ -6,12 +6,31 @@ public struct ContentView: View {
 
     public var body: some View {
             VStack {
-                Text("MessengerApp")
+                Avatar(size: 80)
+                IconTokens.sort
+                    .resizable()
+                    .frame(width: 60
+                           ,height: 60)
+                    .foregroundStyle(ColorTokens.Success.dark)
+                    .backgroundStyle(Color.black)
+
+                Text("H1 MessengerApp")
+                    .font(FontTokens.Heading.h1)
+                Text("H2 MessengerApp")
+                    .font(FontTokens.Heading.h2)
+                Text("H3 MessengerApp")
+                    .font(FontTokens.Heading.h3)
+                Text("H3 MessengerApp")
+                    .font(FontTokens.Heading.h4)
+                Text("H3 MessengerApp")
+                    .font(FontTokens.Heading.h5)
+
+
                 
                 TestButton(title: "Начать") {
-                    print("Нажал кнопку")
                 }
                 .padding()
+                
             }
         }
     }

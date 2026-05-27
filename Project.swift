@@ -20,15 +20,16 @@ let project = Project(
                 "MessengerApp/Sources",
                 "MessengerApp/Resources",
             ],
-            dependencies: [.project(target: "DesignSystem", path: ".")]
+            dependencies: [.target(name: "DesignSystem")]
         ),
         .target(
             name: "DesignSystem",
             destinations: .iOS,
             product: .framework,
             bundleId: "dev.tuist.DesignSystem",
-            infoPlist: .default,
+            infoPlist: .extendingDefault(with: ["UIAppFonts" : "Inter.ttf"]),
             sources: ["Modules/DesignSystem/Sources/**"],
+            resources: ["Modules/DesignSystem/Resources/**"],
             dependencies: []
         ),
         .target(
