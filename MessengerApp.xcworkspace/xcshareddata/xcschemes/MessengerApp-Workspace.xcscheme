@@ -14,38 +14,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "065B169F7E302D108E8D7173"
+               BlueprintIdentifier = "83C9B5D1938C22907FF6E247"
                BuildableName = "DesignSystem.framework"
                BlueprintName = "DesignSystem"
-               ReferencedContainer = "container:MessengerApp.xcodeproj">
-            </BuildableReference>
-         </BuildActionEntry>
-         <BuildActionEntry
-            buildForTesting = "YES"
-            buildForRunning = "YES"
-            buildForProfiling = "YES"
-            buildForArchiving = "YES"
-            buildForAnalyzing = "YES">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "1D9E0A4FD2297411DAA71263"
-               BuildableName = "MessengerApp.app"
-               BlueprintName = "MessengerApp"
-               ReferencedContainer = "container:MessengerApp.xcodeproj">
-            </BuildableReference>
-         </BuildActionEntry>
-         <BuildActionEntry
-            buildForTesting = "YES"
-            buildForRunning = "YES"
-            buildForProfiling = "YES"
-            buildForArchiving = "YES"
-            buildForAnalyzing = "YES">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "76DDD476DA73718A09069442"
-               BuildableName = "MessengerAppTests.xctest"
-               BlueprintName = "MessengerAppTests"
-               ReferencedContainer = "container:MessengerApp.xcodeproj">
+               ReferencedContainer = "container:Modules/DesignSystem/DesignSystem.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -56,17 +28,6 @@
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES">
       <Testables>
-         <TestableReference
-            skipped = "NO"
-            parallelizable = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "76DDD476DA73718A09069442"
-               BuildableName = "MessengerAppTests.xctest"
-               BlueprintName = "MessengerAppTests"
-               ReferencedContainer = "container:MessengerApp.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction
@@ -82,10 +43,10 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "065B169F7E302D108E8D7173"
+            BlueprintIdentifier = "83C9B5D1938C22907FF6E247"
             BuildableName = "DesignSystem.framework"
             BlueprintName = "DesignSystem"
-            ReferencedContainer = "container:MessengerApp.xcodeproj">
+            ReferencedContainer = "container:Modules/DesignSystem/DesignSystem.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
    </LaunchAction>
@@ -98,10 +59,10 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "065B169F7E302D108E8D7173"
+            BlueprintIdentifier = "83C9B5D1938C22907FF6E247"
             BuildableName = "DesignSystem.framework"
             BlueprintName = "DesignSystem"
-            ReferencedContainer = "container:MessengerApp.xcodeproj">
+            ReferencedContainer = "container:Modules/DesignSystem/DesignSystem.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
    </ProfileAction>

@@ -9,7 +9,7 @@ import Foundation
 import SwiftUI
 
 public enum IconTokens {
-    public static let add = Image("add", bundle: .module)
+    public static let add = Image("Add", bundle: .module)
     public static let apple = Image("Apple", bundle: .module)
     public static let arrowDown = Image("ArrowDown", bundle: .module)
     public static let arrowLeft = Image("ArrowLeft", bundle: .module)

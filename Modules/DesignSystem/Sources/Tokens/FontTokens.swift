@@ -10,28 +10,28 @@ import SwiftUI
 
 public enum FontTokens {
     public enum Heading {
-        public static let h1 =  Font.custom("Inter-Regular_ExtraBold", size: 24)
-        public static let h2 = Font.custom("Inter-Regular_ExtraBold", size: 18)
-        public static let h3 = Font.custom("Inter-Regular_ExtraBold", size: 16)
-        public static let h4 = Font.custom("Inter-Regular_Bold", size: 14)
-        public static let h5 = Font.custom("Inter-Regular_Bold", size: 12)
+        public static let h1 = DesignSystemFontFamily.Inter.extraBold.swiftUIFont(size: 24)
+        public static let h2 = DesignSystemFontFamily.Inter.extraBold.swiftUIFont(size: 18)
+        public static let h3 = DesignSystemFontFamily.Inter.extraBold.swiftUIFont(size: 16)
+        public static let h4 = DesignSystemFontFamily.Inter.bold.swiftUIFont(size: 14)
+        public static let h5 = DesignSystemFontFamily.Inter.bold.swiftUIFont(size: 12)
     }
     
     public enum Body {
-        public static let xl = Font.custom("Inter-Regular", size: 18)
-        public static let l = Font.custom("Inter-Regular", size: 16)
-        public static let m = Font.custom("Inter-Regular", size: 14)
-        public static let s = Font.custom("Inter-Regular", size: 12)
-        public static let xs = Font.custom("Inter-Regular_Medium", size: 10)
+        public static let xl = DesignSystemFontFamily.Inter.regular.swiftUIFont(size: 18)
+        public static let l = DesignSystemFontFamily.Inter.regular.swiftUIFont(size: 16)
+        public static let m = DesignSystemFontFamily.Inter.regular.swiftUIFont(size: 14)
+        public static let s = DesignSystemFontFamily.Inter.regular.swiftUIFont(size: 12)
+        public static let xs = DesignSystemFontFamily.Inter.medium.swiftUIFont(size: 10)
     }
     
     public enum Action {
-        public static let l = Font.custom("Inter-Regular_SemiBold", size: 14)
-        public static let m = Font.custom("Inter-Regular_SemiBold", size: 12)
-        public static let s = Font.custom("Inter-Regular_SemiBold", size: 10)
+        public static let l = DesignSystemFontFamily.Inter.semiBold.swiftUIFont(size: 14)
+        public static let m = DesignSystemFontFamily.Inter.semiBold.swiftUIFont(size: 12)
+        public static let s = DesignSystemFontFamily.Inter.semiBold.swiftUIFont(size: 10)
     }
     
     public enum Caption {
-        public static let m = Font.custom("Inter-Regular_SemiBoldr", size: 10)
+        public static let m = DesignSystemFontFamily.Inter.semiBold.swiftUIFont(size: 10)
     }
 }

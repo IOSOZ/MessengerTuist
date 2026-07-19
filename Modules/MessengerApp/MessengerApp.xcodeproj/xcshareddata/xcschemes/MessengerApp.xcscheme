@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1010"
+   LastUpgradeVersion = "2610"
    version = "1.3">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -14,9 +14,9 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "065B169F7E302D108E8D7173"
-               BuildableName = "DesignSystem.framework"
-               BlueprintName = "DesignSystem"
+               BlueprintIdentifier = "1D9E0A4FD2297411DAA71263"
+               BuildableName = "MessengerApp.app"
+               BlueprintName = "MessengerApp"
                ReferencedContainer = "container:MessengerApp.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -41,15 +41,16 @@
       debugDocumentVersioning = "YES"
       debugServiceExtension = "internal"
       allowLocationSimulation = "YES">
-      <MacroExpansion>
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "065B169F7E302D108E8D7173"
-            BuildableName = "DesignSystem.framework"
-            BlueprintName = "DesignSystem"
+            BlueprintIdentifier = "1D9E0A4FD2297411DAA71263"
+            BuildableName = "MessengerApp.app"
+            BlueprintName = "MessengerApp"
             ReferencedContainer = "container:MessengerApp.xcodeproj">
          </BuildableReference>
-      </MacroExpansion>
+      </BuildableProductRunnable>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
@@ -57,15 +58,16 @@
       savedToolIdentifier = ""
       useCustomWorkingDirectory = "NO"
       debugDocumentVersioning = "YES">
-      <MacroExpansion>
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "065B169F7E302D108E8D7173"
-            BuildableName = "DesignSystem.framework"
-            BlueprintName = "DesignSystem"
+            BlueprintIdentifier = "1D9E0A4FD2297411DAA71263"
+            BuildableName = "MessengerApp.app"
+            BlueprintName = "MessengerApp"
             ReferencedContainer = "container:MessengerApp.xcodeproj">
          </BuildableReference>
-      </MacroExpansion>
+      </BuildableProductRunnable>
    </ProfileAction>
    <AnalyzeAction
       buildConfiguration = "Debug">

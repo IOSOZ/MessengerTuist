@@ -19,7 +19,7 @@
       disablePerformanceAntipatternChecker = "YES"
       launchStyle = "0"
       useCustomWorkingDirectory = "YES"
-      customWorkingDirectory = "/Users/olegzuev/Documents/Swift/NewСhapter/MessengerApp/MessengerApp"
+      customWorkingDirectory = "/Users/olegzuev/Documents/Swift/NewСhapter/Messenger"
       ignoresPersistentStateOnLaunch = "NO"
       debugDocumentVersioning = "YES"
       debugServiceExtension = "internal"
