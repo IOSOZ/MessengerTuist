@@ -1,15 +1,23 @@
 import SwiftUI
 import DesignSystem
+import FirebaseCore
+import Authentication
+
 
 @main
 struct MessengerAppApp: App {
+    
     init() {
-            FontRegister.registerFonts()
-        }
+        FirebaseApp.configure()
+        FontRegister.registerFonts()
+    }
+    
+    
     
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            LoginView()
         }
     }
 }
+

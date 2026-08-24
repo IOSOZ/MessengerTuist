@@ -3,18 +3,78 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 55;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0736DF2DAEC3A8CFEB13E98A /* AppAuth.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 53734FA687BB126F15375BC0 /* AppAuth.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		0ADB1C036F9BE8784B115B09 /* FBLPromises.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AFDA5BB26A8793E50164B95D /* FBLPromises.framework */; };
+		0BA85A1FD45A62C6AF7C0B79 /* Firebase_FirebaseCoreExtension.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 5FB4C55379958CEB31782663 /* Firebase_FirebaseCoreExtension.bundle */; };
+		13CA435D79F0AEC241264F5C /* GoogleUtilities_Logger.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EF9510CEE19E58E6BDF12C70 /* GoogleUtilities_Logger.framework */; };
+		1B1F4C43E4C5BE8A93314E04 /* GoogleSignIn.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CEDA99681E0B0509A1A2EAFA /* GoogleSignIn.framework */; };
+		2025E96FEBECBEB97065C8DD /* CoreText.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D22DFCF30CB5DD4CF7E8F70C /* CoreText.framework */; };
+		269EACA6FBE77C5532FB8E00 /* GTMAppAuth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 52D186E8ACF752F0DDCF65C4 /* GTMAppAuth.framework */; };
+		2CD9E501A43AF9F33276FE43 /* GoogleUtilities_GoogleUtilities_AppDelegateSwizzler.bundle in Resources */ = {isa = PBXBuildFile; fileRef = BC702453C2174882619A1D87 /* GoogleUtilities_GoogleUtilities_AppDelegateSwizzler.bundle */; };
+		2D8D135D0EB8981CEAA0EB48 /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 7123AFEBCE91CC733F3D743E /* libz.tbd */; };
+		36E1341AC1F9D7BD6632CD34 /* GoogleUtilities_NSData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 88A8CB0395EFD68EC2A52471 /* GoogleUtilities_NSData.framework */; };
+		36E360F082E47B0CF01DD1FC /* FirebaseCoreInternal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 091701E31D8EA67CAB499DED /* FirebaseCoreInternal.framework */; };
+		37063D25EBB4A80411B5BAFC /* Authentication.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 00C1FAF2586DC752F91DF1A7 /* Authentication.framework */; };
+		37B8C791F5AF8A22535FBC57 /* Promises_FBLPromises.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = 38ACE673B25A99CAD80DC10B /* Promises_FBLPromises.bundle */; };
+		398EEB0A9D3F3FB828610C2E /* GoogleSignIn_GoogleSignIn.bundle in Resources */ = {isa = PBXBuildFile; fileRef = F02012B08528FA276EF41AE6 /* GoogleSignIn_GoogleSignIn.bundle */; };
+		398F2AE94271770E330EB475 /* GTMAppAuth_GTMAppAuth.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 2F35E14C0E39C8C52FA21789 /* GTMAppAuth_GTMAppAuth.bundle */; };
 		40FAC259D754EDC98C4647EF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5463A8394D74FAD4D4D87422 /* ContentView.swift */; };
+		4221BEA3510817D765DFABBE /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CD119005585B160EF6938C1A /* UIKit.framework */; };
 		42D76D904C0CD31C9DDDFDE0 /* DesignSystem.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B41C8E29661AB63746C66147 /* DesignSystem.framework */; };
+		44C318DC9A600A1C0FB0D2EF /* Firebase_FirebaseAuth.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 09DEBB378C985BBC3A3688FB /* Firebase_FirebaseAuth.bundle */; };
+		4E7C6EA8A8868480DF1FF786 /* Firebase_FirebaseCore.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = 3EFDFEAF088EA8ECC9EFAAA0 /* Firebase_FirebaseCore.bundle */; };
+		4EA5B51BB87DB568B73182D8 /* GoogleUtilities_UserDefaults.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1736060E94BECAC56F890430 /* GoogleUtilities_UserDefaults.framework */; };
+		5343FA5EA6ADAD6522C23943 /* GoogleUtilities_GoogleUtilities_Network.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 7ACD2109FA1D7BCD36FF601D /* GoogleUtilities_GoogleUtilities_Network.bundle */; };
+		54261F52FB8DE8262D43D9F4 /* AppAuth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 53734FA687BB126F15375BC0 /* AppAuth.framework */; };
+		544074AB10912DCCA316656B /* GoogleUtilities_GoogleUtilities_Logger.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 30C65EA9EB9CEBB55B464F7F /* GoogleUtilities_GoogleUtilities_Logger.bundle */; };
+		68D1C6B92BB24D073DF8BCE7 /* GoogleUtilities_GoogleUtilities_Reachability.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = D975F471FE416D529A3F65A8 /* GoogleUtilities_GoogleUtilities_Reachability.bundle */; };
+		6AE17323B974AEAD41992810 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 58E441190E93130DB4CF3312 /* Foundation.framework */; };
+		6D8C220AE26B70E3F0E3FC39 /* GTMSessionFetcher_GTMSessionFetcherCore.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = ACA6EB9617F56E7B41C4A9C4 /* GTMSessionFetcher_GTMSessionFetcherCore.bundle */; };
+		6F1E3F5D8EFCDEC63EA3437A /* GoogleUtilities_GoogleUtilities_NSData.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = FEAB6056928EA18125AC107B /* GoogleUtilities_GoogleUtilities_NSData.bundle */; };
+		70F68D36128A16873F547D29 /* LocalAuthentication.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 428AF24F2667DD1E92E1A2F1 /* LocalAuthentication.framework */; };
+		75DBF635A8E1BBC8FE32B2C5 /* GTMAppAuth_GTMAppAuth.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = 2F35E14C0E39C8C52FA21789 /* GTMAppAuth_GTMAppAuth.bundle */; };
+		7A8F12220617E91F38E7B874 /* Firebase_FirebaseCoreExtension.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = 5FB4C55379958CEB31782663 /* Firebase_FirebaseCoreExtension.bundle */; };
+		7AC00A5507EF25B5C74C546C /* Firebase.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B4DDF421ABDDAA58D18E5042 /* Firebase.framework */; };
+		7F3E257A74F0F553D4A45B1C /* Firebase_FirebaseCore.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 3EFDFEAF088EA8ECC9EFAAA0 /* Firebase_FirebaseCore.bundle */; };
+		8AA9BCAAC680AB7842E0B79A /* GoogleUtilities_GoogleUtilities_AppDelegateSwizzler.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = BC702453C2174882619A1D87 /* GoogleUtilities_GoogleUtilities_AppDelegateSwizzler.bundle */; };
+		8BB1655FF7B37C1A76D2D74C /* GoogleUtilities_GoogleUtilities_Logger.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = 30C65EA9EB9CEBB55B464F7F /* GoogleUtilities_GoogleUtilities_Logger.bundle */; };
 		9829B8A6336154CBE7B94F1F /* TuistAssets+MessengerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76E8C83922A0DA6602A43031 /* TuistAssets+MessengerApp.swift */; };
+		9AB883F2247E9DB488422632 /* GoogleUtilities_GoogleUtilities_Network.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = 7ACD2109FA1D7BCD36FF601D /* GoogleUtilities_GoogleUtilities_Network.bundle */; };
+		A166EAE153BEC45DED3C5187 /* GTMSessionFetcher_GTMSessionFetcherCore.bundle in Resources */ = {isa = PBXBuildFile; fileRef = ACA6EB9617F56E7B41C4A9C4 /* GTMSessionFetcher_GTMSessionFetcherCore.bundle */; };
+		A473A25993B21421E6D1820F /* Firebase_FirebaseAuth.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = 09DEBB378C985BBC3A3688FB /* Firebase_FirebaseAuth.bundle */; };
+		A6D0CA69C336421ED3E36711 /* DeviceCheck.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8FE463694A7DC127280218D8 /* DeviceCheck.framework */; };
+		A8D36EC35164BBC38774DEEF /* FirebaseCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C150C54698048FA068FF7E36 /* FirebaseCore.framework */; };
+		A8D72E407201B6B812FA230D /* GoogleUtilities_GoogleUtilities_UserDefaults.bundle in Resources */ = {isa = PBXBuildFile; fileRef = FA7AF3E4C11107B5BE8F0AB0 /* GoogleUtilities_GoogleUtilities_UserDefaults.bundle */; };
+		ACB1DBF28A73A63D83ACB40D /* GoogleSignIn_GoogleSignIn.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = F02012B08528FA276EF41AE6 /* GoogleSignIn_GoogleSignIn.bundle */; };
 		B0D3CE81FF88BFD6D770BAF6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF838B9CCEAC251E884E8FEE /* Assets.xcassets */; };
+		B2C3A4C707984F96868A70A2 /* GTMSessionFetcherCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ABBA4F598CCD659A332366A6 /* GTMSessionFetcherCore.framework */; };
+		B3068C4854F09349A96DEC79 /* GoogleUtilities_GoogleUtilities_Environment.bundle in Resources */ = {isa = PBXBuildFile; fileRef = F4EC0493A9218A47AC869119 /* GoogleUtilities_GoogleUtilities_Environment.bundle */; };
 		BB83CAD8275F4662E8FA0EE4 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA50E3F76BC92B282EBC1B0E /* Preview Assets.xcassets */; };
+		BDB8CFCEC15071B83A96EC16 /* AppAuthCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9E3675B2A67E8674660C0507 /* AppAuthCore.framework */; };
+		C0AF2E868F194C21D462D3EB /* GoogleUtilities_Environment.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9C9B58742DF634EF6F5421B7 /* GoogleUtilities_Environment.framework */; };
+		C22222282709B2196F09B0E2 /* AppAuthCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 9E3675B2A67E8674660C0507 /* AppAuthCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		C2B55A5DD387ABFDB3DA0ECE /* TuistBundle+MessengerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0485E9D9A7124B79D4448532 /* TuistBundle+MessengerApp.swift */; };
+		C405E1FA1A6BE3ED73B1C380 /* Firebase_FirebaseCoreInternal.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = 85B83AC0F59E928965DBE2D7 /* Firebase_FirebaseCoreInternal.bundle */; };
+		C4207C1C40533E37469667FB /* GoogleUtilities_GoogleUtilities_NSData.bundle in Resources */ = {isa = PBXBuildFile; fileRef = FEAB6056928EA18125AC107B /* GoogleUtilities_GoogleUtilities_NSData.bundle */; };
+		C4582D2EA1E1C57223F80A74 /* GoogleUtilities_GoogleUtilities_Reachability.bundle in Resources */ = {isa = PBXBuildFile; fileRef = D975F471FE416D529A3F65A8 /* GoogleUtilities_GoogleUtilities_Reachability.bundle */; };
 		CB8DD34B3FCABCB25647C45F /* MessengerAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AE763416E2FA9FE95FB1B7E /* MessengerAppApp.swift */; };
+		D13A68229EBCA84B50A93BA4 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C02F76262F260C257C83BB52 /* CoreGraphics.framework */; };
+		D4B1C8E15E0C6E2E8E477028 /* third_party_IsAppEncrypted.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A51734E9F8716CD463C044D /* third_party_IsAppEncrypted.framework */; };
+		DA894DE70DCCD1043EFB167F /* AppCheckCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0C257DE82B2D074F749A0037 /* AppCheckCore.framework */; };
+		E0F42A5C33F9F33CE78A771E /* GoogleUtilities_GoogleUtilities_UserDefaults.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = FA7AF3E4C11107B5BE8F0AB0 /* GoogleUtilities_GoogleUtilities_UserDefaults.bundle */; };
+		E5FC57E9F13E06363B8C354A /* GoogleUtilities_GoogleUtilities_Environment.bundle in Dependencies */ = {isa = PBXBuildFile; fileRef = F4EC0493A9218A47AC869119 /* GoogleUtilities_GoogleUtilities_Environment.bundle */; };
+		EB5B7D9DFAEB9329CB5461FF /* Authentication.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 00C1FAF2586DC752F91DF1A7 /* Authentication.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		ECD49D7FE316B8ABA5C9E7B4 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 35493CB62E7D2A089D2418E2 /* Security.framework */; };
 		F12D1A2B10DE6FFADAEFA1E1 /* DesignSystem.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = B41C8E29661AB63746C66147 /* DesignSystem.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F63A976CE7FFC898572D709B /* TuistPlists+MessengerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26F73263B21728C297FC12EA /* TuistPlists+MessengerApp.swift */; };
+		F863300C3A19E9A0FBC09D5D /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = CA15EB63BB74F8913BD55BE2 /* GoogleService-Info.plist */; };
+		F9A28EEEAF967F4FA9FF1D17 /* Firebase_FirebaseCoreInternal.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 85B83AC0F59E928965DBE2D7 /* Firebase_FirebaseCoreInternal.bundle */; };
+		FE1B458F27DED345369A44EB /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BF78AB2F86DD28C88E239C60 /* AppKit.framework */; platformFilters = (macos, ); };
+		FE8821618983D9DFD2924182 /* Promises_FBLPromises.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 38ACE673B25A99CAD80DC10B /* Promises_FBLPromises.bundle */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -24,23 +84,92 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
+				0736DF2DAEC3A8CFEB13E98A /* AppAuth.framework in Embed Frameworks */,
+				C22222282709B2196F09B0E2 /* AppAuthCore.framework in Embed Frameworks */,
+				EB5B7D9DFAEB9329CB5461FF /* Authentication.framework in Embed Frameworks */,
 				F12D1A2B10DE6FFADAEFA1E1 /* DesignSystem.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		FBED4324055D89A5757EEDE1 /* Dependencies */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 8;
+			dstSubfolderSpec = 16;
+			files = (
+				A473A25993B21421E6D1820F /* Firebase_FirebaseAuth.bundle in Dependencies */,
+				4E7C6EA8A8868480DF1FF786 /* Firebase_FirebaseCore.bundle in Dependencies */,
+				7A8F12220617E91F38E7B874 /* Firebase_FirebaseCoreExtension.bundle in Dependencies */,
+				C405E1FA1A6BE3ED73B1C380 /* Firebase_FirebaseCoreInternal.bundle in Dependencies */,
+				75DBF635A8E1BBC8FE32B2C5 /* GTMAppAuth_GTMAppAuth.bundle in Dependencies */,
+				6D8C220AE26B70E3F0E3FC39 /* GTMSessionFetcher_GTMSessionFetcherCore.bundle in Dependencies */,
+				ACB1DBF28A73A63D83ACB40D /* GoogleSignIn_GoogleSignIn.bundle in Dependencies */,
+				8AA9BCAAC680AB7842E0B79A /* GoogleUtilities_GoogleUtilities_AppDelegateSwizzler.bundle in Dependencies */,
+				E5FC57E9F13E06363B8C354A /* GoogleUtilities_GoogleUtilities_Environment.bundle in Dependencies */,
+				8BB1655FF7B37C1A76D2D74C /* GoogleUtilities_GoogleUtilities_Logger.bundle in Dependencies */,
+				6F1E3F5D8EFCDEC63EA3437A /* GoogleUtilities_GoogleUtilities_NSData.bundle in Dependencies */,
+				9AB883F2247E9DB488422632 /* GoogleUtilities_GoogleUtilities_Network.bundle in Dependencies */,
+				68D1C6B92BB24D073DF8BCE7 /* GoogleUtilities_GoogleUtilities_Reachability.bundle in Dependencies */,
+				E0F42A5C33F9F33CE78A771E /* GoogleUtilities_GoogleUtilities_UserDefaults.bundle in Dependencies */,
+				37B8C791F5AF8A22535FBC57 /* Promises_FBLPromises.bundle in Dependencies */,
+			);
+			name = Dependencies;
+			runOnlyForDeploymentPostprocessing = 1;
+		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		00C1FAF2586DC752F91DF1A7 /* Authentication.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Authentication.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		0485E9D9A7124B79D4448532 /* TuistBundle+MessengerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistBundle+MessengerApp.swift"; sourceTree = "<group>"; };
+		091701E31D8EA67CAB499DED /* FirebaseCoreInternal.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = FirebaseCoreInternal.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		09DEBB378C985BBC3A3688FB /* Firebase_FirebaseAuth.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Firebase_FirebaseAuth.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		0AE763416E2FA9FE95FB1B7E /* MessengerAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessengerAppApp.swift; sourceTree = "<group>"; };
+		0C257DE82B2D074F749A0037 /* AppCheckCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppCheckCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1736060E94BECAC56F890430 /* GoogleUtilities_UserDefaults.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = GoogleUtilities_UserDefaults.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		26F73263B21728C297FC12EA /* TuistPlists+MessengerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistPlists+MessengerApp.swift"; sourceTree = "<group>"; };
+		2F35E14C0E39C8C52FA21789 /* GTMAppAuth_GTMAppAuth.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GTMAppAuth_GTMAppAuth.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		30C65EA9EB9CEBB55B464F7F /* GoogleUtilities_GoogleUtilities_Logger.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoogleUtilities_GoogleUtilities_Logger.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		35493CB62E7D2A089D2418E2 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework; sourceTree = DEVELOPER_DIR; };
+		38ACE673B25A99CAD80DC10B /* Promises_FBLPromises.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Promises_FBLPromises.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		3EFDFEAF088EA8ECC9EFAAA0 /* Firebase_FirebaseCore.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Firebase_FirebaseCore.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		428AF24F2667DD1E92E1A2F1 /* LocalAuthentication.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = LocalAuthentication.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LocalAuthentication.framework; sourceTree = DEVELOPER_DIR; };
+		52D186E8ACF752F0DDCF65C4 /* GTMAppAuth.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = GTMAppAuth.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		53734FA687BB126F15375BC0 /* AppAuth.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppAuth.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		5463A8394D74FAD4D4D87422 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		58E441190E93130DB4CF3312 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		5FB4C55379958CEB31782663 /* Firebase_FirebaseCoreExtension.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Firebase_FirebaseCoreExtension.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A51734E9F8716CD463C044D /* third_party_IsAppEncrypted.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = third_party_IsAppEncrypted.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7123AFEBCE91CC733F3D743E /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/usr/lib/libz.tbd; sourceTree = DEVELOPER_DIR; };
 		76E8C83922A0DA6602A43031 /* TuistAssets+MessengerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TuistAssets+MessengerApp.swift"; sourceTree = "<group>"; };
+		7ACD2109FA1D7BCD36FF601D /* GoogleUtilities_GoogleUtilities_Network.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoogleUtilities_GoogleUtilities_Network.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		81A0A463ECA78ED41246E32A /* MessengerApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MessengerApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		85B83AC0F59E928965DBE2D7 /* Firebase_FirebaseCoreInternal.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Firebase_FirebaseCoreInternal.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		88A8CB0395EFD68EC2A52471 /* GoogleUtilities_NSData.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = GoogleUtilities_NSData.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FE463694A7DC127280218D8 /* DeviceCheck.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceCheck.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/DeviceCheck.framework; sourceTree = DEVELOPER_DIR; };
+		9C9B58742DF634EF6F5421B7 /* GoogleUtilities_Environment.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = GoogleUtilities_Environment.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9E3675B2A67E8674660C0507 /* AppAuthCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppAuthCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		A8E7EFE9165C689C819B61F8 /* MessengerApp-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "MessengerApp-Info.plist"; sourceTree = "<group>"; };
 		AA50E3F76BC92B282EBC1B0E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		ABBA4F598CCD659A332366A6 /* GTMSessionFetcherCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = GTMSessionFetcherCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		ACA6EB9617F56E7B41C4A9C4 /* GTMSessionFetcher_GTMSessionFetcherCore.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GTMSessionFetcher_GTMSessionFetcherCore.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		AF838B9CCEAC251E884E8FEE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AFDA5BB26A8793E50164B95D /* FBLPromises.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = FBLPromises.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		B41C8E29661AB63746C66147 /* DesignSystem.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = DesignSystem.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B4DDF421ABDDAA58D18E5042 /* Firebase.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Firebase.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC702453C2174882619A1D87 /* GoogleUtilities_GoogleUtilities_AppDelegateSwizzler.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoogleUtilities_GoogleUtilities_AppDelegateSwizzler.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF78AB2F86DD28C88E239C60 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AppKit.framework; sourceTree = DEVELOPER_DIR; };
+		C02F76262F260C257C83BB52 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework; sourceTree = DEVELOPER_DIR; };
+		C150C54698048FA068FF7E36 /* FirebaseCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = FirebaseCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA15EB63BB74F8913BD55BE2 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		CD119005585B160EF6938C1A /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
+		CEDA99681E0B0509A1A2EAFA /* GoogleSignIn.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = GoogleSignIn.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D22DFCF30CB5DD4CF7E8F70C /* CoreText.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreText.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreText.framework; sourceTree = DEVELOPER_DIR; };
+		D975F471FE416D529A3F65A8 /* GoogleUtilities_GoogleUtilities_Reachability.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoogleUtilities_GoogleUtilities_Reachability.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		EF9510CEE19E58E6BDF12C70 /* GoogleUtilities_Logger.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = GoogleUtilities_Logger.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F02012B08528FA276EF41AE6 /* GoogleSignIn_GoogleSignIn.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoogleSignIn_GoogleSignIn.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4EC0493A9218A47AC869119 /* GoogleUtilities_GoogleUtilities_Environment.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoogleUtilities_GoogleUtilities_Environment.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA7AF3E4C11107B5BE8F0AB0 /* GoogleUtilities_GoogleUtilities_UserDefaults.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoogleUtilities_GoogleUtilities_UserDefaults.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		FEAB6056928EA18125AC107B /* GoogleUtilities_GoogleUtilities_NSData.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GoogleUtilities_GoogleUtilities_NSData.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -48,7 +177,32 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FE1B458F27DED345369A44EB /* AppKit.framework in Frameworks */,
+				D13A68229EBCA84B50A93BA4 /* CoreGraphics.framework in Frameworks */,
+				2025E96FEBECBEB97065C8DD /* CoreText.framework in Frameworks */,
+				A6D0CA69C336421ED3E36711 /* DeviceCheck.framework in Frameworks */,
+				6AE17323B974AEAD41992810 /* Foundation.framework in Frameworks */,
+				70F68D36128A16873F547D29 /* LocalAuthentication.framework in Frameworks */,
+				ECD49D7FE316B8ABA5C9E7B4 /* Security.framework in Frameworks */,
+				4221BEA3510817D765DFABBE /* UIKit.framework in Frameworks */,
+				2D8D135D0EB8981CEAA0EB48 /* libz.tbd in Frameworks */,
+				54261F52FB8DE8262D43D9F4 /* AppAuth.framework in Frameworks */,
+				BDB8CFCEC15071B83A96EC16 /* AppAuthCore.framework in Frameworks */,
+				DA894DE70DCCD1043EFB167F /* AppCheckCore.framework in Frameworks */,
+				37063D25EBB4A80411B5BAFC /* Authentication.framework in Frameworks */,
 				42D76D904C0CD31C9DDDFDE0 /* DesignSystem.framework in Frameworks */,
+				0ADB1C036F9BE8784B115B09 /* FBLPromises.framework in Frameworks */,
+				7AC00A5507EF25B5C74C546C /* Firebase.framework in Frameworks */,
+				A8D36EC35164BBC38774DEEF /* FirebaseCore.framework in Frameworks */,
+				36E360F082E47B0CF01DD1FC /* FirebaseCoreInternal.framework in Frameworks */,
+				269EACA6FBE77C5532FB8E00 /* GTMAppAuth.framework in Frameworks */,
+				B2C3A4C707984F96868A70A2 /* GTMSessionFetcherCore.framework in Frameworks */,
+				1B1F4C43E4C5BE8A93314E04 /* GoogleSignIn.framework in Frameworks */,
+				C0AF2E868F194C21D462D3EB /* GoogleUtilities_Environment.framework in Frameworks */,
+				13CA435D79F0AEC241264F5C /* GoogleUtilities_Logger.framework in Frameworks */,
+				36E1341AC1F9D7BD6632CD34 /* GoogleUtilities_NSData.framework in Frameworks */,
+				4EA5B51BB87DB568B73182D8 /* GoogleUtilities_UserDefaults.framework in Frameworks */,
+				D4B1C8E15E0C6E2E8E477028 /* third_party_IsAppEncrypted.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,8 +229,39 @@
 		55A5EE68F221B6A489DA6D70 /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				53734FA687BB126F15375BC0 /* AppAuth.framework */,
+				9E3675B2A67E8674660C0507 /* AppAuthCore.framework */,
+				0C257DE82B2D074F749A0037 /* AppCheckCore.framework */,
+				00C1FAF2586DC752F91DF1A7 /* Authentication.framework */,
 				B41C8E29661AB63746C66147 /* DesignSystem.framework */,
+				AFDA5BB26A8793E50164B95D /* FBLPromises.framework */,
+				09DEBB378C985BBC3A3688FB /* Firebase_FirebaseAuth.bundle */,
+				3EFDFEAF088EA8ECC9EFAAA0 /* Firebase_FirebaseCore.bundle */,
+				5FB4C55379958CEB31782663 /* Firebase_FirebaseCoreExtension.bundle */,
+				85B83AC0F59E928965DBE2D7 /* Firebase_FirebaseCoreInternal.bundle */,
+				B4DDF421ABDDAA58D18E5042 /* Firebase.framework */,
+				C150C54698048FA068FF7E36 /* FirebaseCore.framework */,
+				091701E31D8EA67CAB499DED /* FirebaseCoreInternal.framework */,
+				F02012B08528FA276EF41AE6 /* GoogleSignIn_GoogleSignIn.bundle */,
+				CEDA99681E0B0509A1A2EAFA /* GoogleSignIn.framework */,
+				9C9B58742DF634EF6F5421B7 /* GoogleUtilities_Environment.framework */,
+				BC702453C2174882619A1D87 /* GoogleUtilities_GoogleUtilities_AppDelegateSwizzler.bundle */,
+				F4EC0493A9218A47AC869119 /* GoogleUtilities_GoogleUtilities_Environment.bundle */,
+				30C65EA9EB9CEBB55B464F7F /* GoogleUtilities_GoogleUtilities_Logger.bundle */,
+				7ACD2109FA1D7BCD36FF601D /* GoogleUtilities_GoogleUtilities_Network.bundle */,
+				FEAB6056928EA18125AC107B /* GoogleUtilities_GoogleUtilities_NSData.bundle */,
+				D975F471FE416D529A3F65A8 /* GoogleUtilities_GoogleUtilities_Reachability.bundle */,
+				FA7AF3E4C11107B5BE8F0AB0 /* GoogleUtilities_GoogleUtilities_UserDefaults.bundle */,
+				EF9510CEE19E58E6BDF12C70 /* GoogleUtilities_Logger.framework */,
+				88A8CB0395EFD68EC2A52471 /* GoogleUtilities_NSData.framework */,
+				1736060E94BECAC56F890430 /* GoogleUtilities_UserDefaults.framework */,
+				2F35E14C0E39C8C52FA21789 /* GTMAppAuth_GTMAppAuth.bundle */,
+				52D186E8ACF752F0DDCF65C4 /* GTMAppAuth.framework */,
+				ACA6EB9617F56E7B41C4A9C4 /* GTMSessionFetcher_GTMSessionFetcherCore.bundle */,
+				ABBA4F598CCD659A332366A6 /* GTMSessionFetcherCore.framework */,
 				81A0A463ECA78ED41246E32A /* MessengerApp.app */,
+				38ACE673B25A99CAD80DC10B /* Promises_FBLPromises.bundle */,
+				6A51734E9F8716CD463C044D /* third_party_IsAppEncrypted.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -103,7 +288,32 @@
 			children = (
 				55A5EE68F221B6A489DA6D70 /* Products */,
 				BD48CEA7491D6269BF2FD996 /* Project */,
+				A1B89D719C77022BA7AF1C4E /* Frameworks */,
 			);
+			sourceTree = "<group>";
+		};
+		A1B89D719C77022BA7AF1C4E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BF78AB2F86DD28C88E239C60 /* AppKit.framework */,
+				C02F76262F260C257C83BB52 /* CoreGraphics.framework */,
+				D22DFCF30CB5DD4CF7E8F70C /* CoreText.framework */,
+				8FE463694A7DC127280218D8 /* DeviceCheck.framework */,
+				58E441190E93130DB4CF3312 /* Foundation.framework */,
+				7123AFEBCE91CC733F3D743E /* libz.tbd */,
+				428AF24F2667DD1E92E1A2F1 /* LocalAuthentication.framework */,
+				35493CB62E7D2A089D2418E2 /* Security.framework */,
+				CD119005585B160EF6938C1A /* UIKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AEF33BBC37C466EA215545A3 /* Plists */ = {
+			isa = PBXGroup;
+			children = (
+				CA15EB63BB74F8913BD55BE2 /* GoogleService-Info.plist */,
+			);
+			path = Plists;
 			sourceTree = "<group>";
 		};
 		BD48CEA7491D6269BF2FD996 /* Project */ = {
@@ -121,6 +331,7 @@
 			children = (
 				76E8C83922A0DA6602A43031 /* TuistAssets+MessengerApp.swift */,
 				0485E9D9A7124B79D4448532 /* TuistBundle+MessengerApp.swift */,
+				26F73263B21728C297FC12EA /* TuistPlists+MessengerApp.swift */,
 			);
 			path = Sources;
 			sourceTree = "<group>";
@@ -128,6 +339,7 @@
 		D8D7F86D2052995A1AC286DD /* Resources */ = {
 			isa = PBXGroup;
 			children = (
+				AEF33BBC37C466EA215545A3 /* Plists */,
 				3F679B260983F0AAF26B2BA6 /* Preview Content */,
 				AF838B9CCEAC251E884E8FEE /* Assets.xcassets */,
 			);
@@ -145,6 +357,7 @@
 				967950BD4B42A4874764A31C /* Resources */,
 				6362B146BE34D5D3646C4272 /* Frameworks */,
 				11E72DA40CC7CCC1FD751761 /* Embed Frameworks */,
+				FBED4324055D89A5757EEDE1 /* Dependencies */,
 			);
 			buildRules = (
 			);
@@ -164,7 +377,8 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+				};
 			};
 			buildConfigurationList = A26EC79FEC60DB5CBD2ED895 /* Build configuration list for PBXProject "MessengerApp" */;
 			compatibilityVersion = "Xcode 14.0";
@@ -190,7 +404,23 @@
 			buildActionMask = 2147483647;
 			files = (
 				B0D3CE81FF88BFD6D770BAF6 /* Assets.xcassets in Resources */,
+				F863300C3A19E9A0FBC09D5D /* GoogleService-Info.plist in Resources */,
 				BB83CAD8275F4662E8FA0EE4 /* Preview Assets.xcassets in Resources */,
+				44C318DC9A600A1C0FB0D2EF /* Firebase_FirebaseAuth.bundle in Resources */,
+				7F3E257A74F0F553D4A45B1C /* Firebase_FirebaseCore.bundle in Resources */,
+				0BA85A1FD45A62C6AF7C0B79 /* Firebase_FirebaseCoreExtension.bundle in Resources */,
+				F9A28EEEAF967F4FA9FF1D17 /* Firebase_FirebaseCoreInternal.bundle in Resources */,
+				398F2AE94271770E330EB475 /* GTMAppAuth_GTMAppAuth.bundle in Resources */,
+				A166EAE153BEC45DED3C5187 /* GTMSessionFetcher_GTMSessionFetcherCore.bundle in Resources */,
+				398EEB0A9D3F3FB828610C2E /* GoogleSignIn_GoogleSignIn.bundle in Resources */,
+				2CD9E501A43AF9F33276FE43 /* GoogleUtilities_GoogleUtilities_AppDelegateSwizzler.bundle in Resources */,
+				B3068C4854F09349A96DEC79 /* GoogleUtilities_GoogleUtilities_Environment.bundle in Resources */,
+				544074AB10912DCCA316656B /* GoogleUtilities_GoogleUtilities_Logger.bundle in Resources */,
+				C4207C1C40533E37469667FB /* GoogleUtilities_GoogleUtilities_NSData.bundle in Resources */,
+				5343FA5EA6ADAD6522C23943 /* GoogleUtilities_GoogleUtilities_Network.bundle in Resources */,
+				C4582D2EA1E1C57223F80A74 /* GoogleUtilities_GoogleUtilities_Reachability.bundle in Resources */,
+				A8D72E407201B6B812FA230D /* GoogleUtilities_GoogleUtilities_UserDefaults.bundle in Resources */,
+				FE8821618983D9DFD2924182 /* Promises_FBLPromises.bundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -203,6 +433,7 @@
 			files = (
 				9829B8A6336154CBE7B94F1F /* TuistAssets+MessengerApp.swift in Sources */,
 				C2B55A5DD387ABFDB3DA0ECE /* TuistBundle+MessengerApp.swift in Sources */,
+				F63A976CE7FFC898572D709B /* TuistPlists+MessengerApp.swift in Sources */,
 				40FAC259D754EDC98C4647EF /* ContentView.swift in Sources */,
 				CB8DD34B3FCABCB25647C45F /* MessengerAppApp.swift in Sources */,
 			);
@@ -218,15 +449,116 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				ENABLE_PREVIEWS = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/AppAuth-iOS/Sources/AppAuth",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/AppAuth-iOS/Sources/AppAuth/iOS",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/AppAuth-iOS/Sources/AppAuth/macOS",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/AppAuth-iOS/Sources/AppAuth/macOS/LoopbackHTTPServer",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/AppAuth-iOS/Sources/AppAuthCore",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleSignIn-iOS",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleSignIn-iOS/GoogleSignIn/Sources/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/AppDelegateSwizzler/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/Environment/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/Logger/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/NSData+zlib/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/Network/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/Reachability/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/UserDefaults/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/third_party/IsAppEncrypted/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/app-check",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/app-check/AppCheckCore/Sources/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/CoreOnly/Sources",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/FirebaseAppCheck/Interop/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/FirebaseAuth/Interop/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/FirebaseCore/Extension",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/FirebaseCore/Sources/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/gtm-session-fetcher/Sources/Core/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/interop-ios-for-google-sdks/RecaptchaEnterprise/RecaptchaInterop/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/promises/Sources/FBLPromises/include",
+				);
 				INFOPLIST_FILE = "Derived/InfoPlists/MessengerApp-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/CoreOnly/Sources/module.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/checkouts/promises/Sources/FBLPromises/include/module.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/AppAuth/AppAuth.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/AppAuthCore/AppAuthCore.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/AppCheckCore/AppCheckCore.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseAppCheckInterop/FirebaseAppCheckInterop.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseAuthInternal/FirebaseAuthInternal.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseAuthInterop/FirebaseAuthInterop.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseCore/FirebaseCore.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseCoreExtension/FirebaseCoreExtension.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GTMSessionFetcherCore/GTMSessionFetcherCore.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleSignIn/GoogleSignIn.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_AppDelegateSwizzler/GoogleUtilities_AppDelegateSwizzler.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Environment/GoogleUtilities_Environment.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Logger/GoogleUtilities_Logger.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_NSData/GoogleUtilities_NSData.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Network/GoogleUtilities_Network.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Reachability/GoogleUtilities_Reachability.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_UserDefaults/GoogleUtilities_UserDefaults.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/RecaptchaInterop/RecaptchaInterop.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/third_party_IsAppEncrypted/third_party_IsAppEncrypted.modulemap",
+				);
 				OTHER_LDFLAGS = (
 					"$(inherited)",
+					"-ObjC",
 					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				OTHER_SWIFT_FLAGS = (
+					"$(inherited)",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/CoreOnly/Sources/module.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/checkouts/promises/Sources/FBLPromises/include/module.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/AppAuth/AppAuth.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/AppAuthCore/AppAuthCore.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/AppCheckCore/AppCheckCore.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseAppCheckInterop/FirebaseAppCheckInterop.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseAuthInternal/FirebaseAuthInternal.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseAuthInterop/FirebaseAuthInterop.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseCore/FirebaseCore.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseCoreExtension/FirebaseCoreExtension.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GTMSessionFetcherCore/GTMSessionFetcherCore.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleSignIn/GoogleSignIn.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_AppDelegateSwizzler/GoogleUtilities_AppDelegateSwizzler.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Environment/GoogleUtilities_Environment.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Logger/GoogleUtilities_Logger.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_NSData/GoogleUtilities_NSData.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Network/GoogleUtilities_Network.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Reachability/GoogleUtilities_Reachability.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_UserDefaults/GoogleUtilities_UserDefaults.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/RecaptchaInterop/RecaptchaInterop.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/third_party_IsAppEncrypted/third_party_IsAppEncrypted.modulemap",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = dev.tuist.MessengerApp;
 				PRODUCT_NAME = MessengerApp;
@@ -234,7 +566,10 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					"$(inherited)",
+					DEBUG,
+				);
 				SWIFT_COMPILATION_MODE = singlefile;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5;
@@ -249,15 +584,116 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				ENABLE_PREVIEWS = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/AppAuth-iOS/Sources/AppAuth",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/AppAuth-iOS/Sources/AppAuth/iOS",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/AppAuth-iOS/Sources/AppAuth/macOS",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/AppAuth-iOS/Sources/AppAuth/macOS/LoopbackHTTPServer",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/AppAuth-iOS/Sources/AppAuthCore",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleSignIn-iOS",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleSignIn-iOS/GoogleSignIn/Sources/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/AppDelegateSwizzler/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/Environment/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/Logger/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/NSData+zlib/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/Network/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/Reachability/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/GoogleUtilities/UserDefaults/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/GoogleUtilities/third_party/IsAppEncrypted/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/app-check",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/app-check/AppCheckCore/Sources/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/CoreOnly/Sources",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/FirebaseAppCheck/Interop/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/FirebaseAuth/Interop/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/FirebaseCore/Extension",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/FirebaseCore/Sources/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/gtm-session-fetcher/Sources/Core/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/interop-ios-for-google-sdks/RecaptchaEnterprise/RecaptchaInterop/Public",
+					"$(SRCROOT)/../../Tuist/.build/checkouts/promises/Sources/FBLPromises/include",
+				);
 				INFOPLIST_FILE = "Derived/InfoPlists/MessengerApp-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/CoreOnly/Sources/module.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/checkouts/promises/Sources/FBLPromises/include/module.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/AppAuth/AppAuth.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/AppAuthCore/AppAuthCore.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/AppCheckCore/AppCheckCore.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseAppCheckInterop/FirebaseAppCheckInterop.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseAuthInternal/FirebaseAuthInternal.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseAuthInterop/FirebaseAuthInterop.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseCore/FirebaseCore.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseCoreExtension/FirebaseCoreExtension.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GTMSessionFetcherCore/GTMSessionFetcherCore.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleSignIn/GoogleSignIn.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_AppDelegateSwizzler/GoogleUtilities_AppDelegateSwizzler.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Environment/GoogleUtilities_Environment.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Logger/GoogleUtilities_Logger.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_NSData/GoogleUtilities_NSData.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Network/GoogleUtilities_Network.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Reachability/GoogleUtilities_Reachability.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_UserDefaults/GoogleUtilities_UserDefaults.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/RecaptchaInterop/RecaptchaInterop.modulemap",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/third_party_IsAppEncrypted/third_party_IsAppEncrypted.modulemap",
+				);
 				OTHER_LDFLAGS = (
 					"$(inherited)",
+					"-ObjC",
 					"-L$(DT_TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)",
+				);
+				OTHER_SWIFT_FLAGS = (
+					"$(inherited)",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/checkouts/firebase-ios-sdk/CoreOnly/Sources/module.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/checkouts/promises/Sources/FBLPromises/include/module.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/AppAuth/AppAuth.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/AppAuthCore/AppAuthCore.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/AppCheckCore/AppCheckCore.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseAppCheckInterop/FirebaseAppCheckInterop.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseAuthInternal/FirebaseAuthInternal.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseAuthInterop/FirebaseAuthInterop.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseCore/FirebaseCore.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/FirebaseCoreExtension/FirebaseCoreExtension.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GTMSessionFetcherCore/GTMSessionFetcherCore.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleSignIn/GoogleSignIn.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_AppDelegateSwizzler/GoogleUtilities_AppDelegateSwizzler.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Environment/GoogleUtilities_Environment.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Logger/GoogleUtilities_Logger.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_NSData/GoogleUtilities_NSData.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Network/GoogleUtilities_Network.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_Reachability/GoogleUtilities_Reachability.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/GoogleUtilities_UserDefaults/GoogleUtilities_UserDefaults.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/RecaptchaInterop/RecaptchaInterop.modulemap",
+					"-Xcc",
+					"-fmodule-map-file=$(SRCROOT)/../../Tuist/.build/tuist-derived/ModuleMaps/third_party_IsAppEncrypted/third_party_IsAppEncrypted.modulemap",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = dev.tuist.MessengerApp;
 				PRODUCT_NAME = MessengerApp;
@@ -311,7 +747,6 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -322,7 +757,6 @@
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -366,7 +800,6 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -384,7 +817,6 @@
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 			};
 			name = Debug;
 		};

@@ -8,15 +8,17 @@ import PackageDescription
         // Customize the product types for specific package product
         // Default is .staticFramework
         // productTypes: ["Alamofire": .framework,]
-        productTypes: [:]
+        
+        
+        productTypes: ["AppAuth": .framework]
     )
 #endif
 
 let package = Package(
     name: "MessengerApp",
     dependencies: [
-        // Add your own dependencies here:
-        // .package(url: "https://github.com/Alamofire/Alamofire", from: "5.0.0"),
-        // You can read more about dependencies here: https://docs.tuist.io/documentation/tuist/dependencies
+        .package(url: "https://github.com/firebase/firebase-ios-sdk",
+                 from: "12.18.0"),
+        .package(url: "https://github.com/google/GoogleSignIn-iOS", from: "9.2.0")
     ]
 )

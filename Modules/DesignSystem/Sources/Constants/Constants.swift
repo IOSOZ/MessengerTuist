@@ -34,6 +34,8 @@ public enum Spacing {
     public static let x1: CGFloat = 4
     /// 8
     public static let x2: CGFloat = 8
+    /// 12
+    public static let x2_5: CGFloat = 12
     /// 16
     public static let x3: CGFloat = 16
     /// 24

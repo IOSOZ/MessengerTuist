@@ -25,13 +25,3 @@ struct Interest: Identifiable {
     }
 }
 
-let interests: [String] = [
-    "User Interface",
-    "User Experience",
-    "User Research",
-    "UX Writing",
-    "User Testing",
-    "Service Design",
-    "Strategy",
-    "Design Systems"
-]

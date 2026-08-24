@@ -26,7 +26,7 @@ public struct TextFieldView: View {
     private let placeholder: String
     private let kind: TextFieldKind
     
-    private let state: Binding<TextFieldState>
+    private let state: TextFieldState
     private let text: Binding<String>
     
     @State private var isSecureTextVisible = false
@@ -36,7 +36,7 @@ public struct TextFieldView: View {
         title: String? = nil,
         placeholder: String,
         text: Binding<String>,
-        state: Binding<TextFieldState>,
+        state: TextFieldState,
         kind: TextFieldKind = .regular
     ) {
         self.title = title
@@ -88,12 +88,12 @@ public struct TextFieldView: View {
             )
             .clipShape(RoundedRectangle(cornerRadius: Size.s12))
         }
-        .disabled(state.wrappedValue == .unavailable)
+        .disabled(state == .unavailable)
     }
     
     // MARK: - Private Properties
     private var borderColor: Color {
-        switch state.wrappedValue {
+        switch state {
         case .normal:
             if isFocused {
                 return theme.colors.highlight.darkest
@@ -108,38 +108,38 @@ public struct TextFieldView: View {
     }
     
     private var backgroundColor: Color {
-        state.wrappedValue == .unavailable ? theme.colors.neutralLight.light : .white
+        state == .unavailable ? theme.colors.neutralLight.light : .white
     }
     
     private var titleColor: Color {
-        state.wrappedValue == .unavailable ? theme.colors.neutralDark.lightest : theme.colors.neutralDark.dark
+        state == .unavailable ? theme.colors.neutralDark.lightest : theme.colors.neutralDark.dark
     }
     
     private var textColor: Color {
-        state.wrappedValue == .unavailable ? theme.colors.neutralDark.lightest : theme.colors.neutralDark.darkest
+        state == .unavailable ? theme.colors.neutralDark.lightest : theme.colors.neutralDark.darkest
     }
 }
 
-#Preview {
-    @Previewable @Environment(\.theme)  var theme
-    @Previewable @State var state: TextFieldState = .normal
-    @Previewable @State var text = "text"
-    ZStack {
-        Color.gray
-        TextFieldView(
-            title: "Title",
-            placeholder: "Placeholder",
-            text: $text,
-            state: $state,
-            kind: .secure,
-        )
-        .frame(width: 350)
-        .onChange(of: text) { oldValue, newValue in
-            if newValue == "111" {
-                state = .error
-            } else if newValue == "1234" {
-                state = .unavailable
-            }
-        }
-    }
-}
+//#Preview {
+//    @Previewable @Environment(\.theme)  var theme
+//    @Previewable var state: TextFieldState = .normal
+//    @Previewable @State var text = "text"
+//    ZStack {
+//        Color.gray
+//        TextFieldView(
+//            title: "Title",
+//            placeholder: "Placeholder",
+//            text: $text,
+//            state: state,
+//            kind: .secure,
+//        )
+//        .frame(width: 350)
+//        .onChange(of: text) { oldValue, newValue in
+//            if newValue == "111" {
+//                state = .error
+//            } else if newValue == "1234" {
+//                state = .unavailable
+//            }
+//        }
+//    }
+//}

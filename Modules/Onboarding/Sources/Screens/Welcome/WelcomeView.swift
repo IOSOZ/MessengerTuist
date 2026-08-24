@@ -66,6 +66,6 @@ struct WelcomeView: View {
     }
 }
 
-//#Preview {
-//    WelcomeView(onFinished: {})
-//}
+#Preview {
+    WelcomeView(onFinished: {})
+}

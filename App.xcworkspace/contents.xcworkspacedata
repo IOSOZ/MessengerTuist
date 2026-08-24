@@ -5,6 +5,9 @@
       location = "group:Modules"
       name = "Modules">
       <FileRef
+         location = "group:Authentication/Authentication.xcodeproj">
+      </FileRef>
+      <FileRef
          location = "group:DesignSystem/DesignSystem.xcodeproj">
       </FileRef>
       <FileRef
@@ -12,6 +15,37 @@
       </FileRef>
       <FileRef
          location = "group:Onboarding/Onboarding.xcodeproj">
+      </FileRef>
+   </Group>
+   <Group
+      location = "container:"
+      name = "Dependencies">
+      <FileRef
+         location = "group:Tuist/.build/tuist-derived/Projects/AppAuth/AppAuth.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Tuist/.build/tuist-derived/Projects/AppCheck/AppCheck.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Tuist/.build/tuist-derived/Projects/Firebase/Firebase.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Tuist/.build/tuist-derived/Projects/GTMAppAuth/GTMAppAuth.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Tuist/.build/tuist-derived/Projects/GTMSessionFetcher/GTMSessionFetcher.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Tuist/.build/tuist-derived/Projects/GoogleSignIn/GoogleSignIn.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Tuist/.build/tuist-derived/Projects/GoogleUtilities/GoogleUtilities.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Tuist/.build/tuist-derived/Projects/InteropForGoogle/InteropForGoogle.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Tuist/.build/tuist-derived/Projects/Promises/Promises.xcodeproj">
       </FileRef>
    </Group>
 </Workspace>

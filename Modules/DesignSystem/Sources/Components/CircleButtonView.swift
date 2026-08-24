@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-struct CircleButtonView: View {
+public struct CircleButtonView: View {
     @Environment(\.theme) private var theme
     
     private let icon: Image
@@ -31,7 +31,6 @@ struct CircleButtonView: View {
                 .scaledToFit()
                 .foregroundStyle(theme.colors.neutralLight.lightest)
                 .frame(width: Size.s12, height: Size.s12)
-                
         }
         .frame(width: 40, height: 40)
         .background(color)

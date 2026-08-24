@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>883299407319-ae171el4usivtgj9921nb4dscpis3u7t.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.883299407319-ae171el4usivtgj9921nb4dscpis3u7t</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDn2frWOHd6jVqnKJ6fwf1dgwmHC1GSyKE</string>
+	<key>GCM_SENDER_ID</key>
+	<string>883299407319</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>dev.tuist.MessengerApp</string>
+	<key>PROJECT_ID</key>
+	<string>messengerapp-c32dd</string>
+	<key>STORAGE_BUCKET</key>
+	<string>messengerapp-c32dd.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:883299407319:ios:0d7527fcb502192d94a792</string>
+</dict>
+</plist>

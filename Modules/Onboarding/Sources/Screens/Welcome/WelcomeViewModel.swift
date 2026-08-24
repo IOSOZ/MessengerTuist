@@ -6,7 +6,6 @@
 //
 
 import Foundation
-import SwiftUI
 
 final class WelcomeViewModel: ObservableObject {
     @Published var currentPageIndex = 0

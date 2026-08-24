@@ -6,5 +6,6 @@ let workspace = Workspace(
         "Modules/MessengerApp",
         "Modules/Onboarding",
         "Modules/DesignSystem",
+        "Modules/Authentication",
     ]
 )
