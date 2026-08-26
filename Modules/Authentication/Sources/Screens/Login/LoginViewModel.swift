@@ -12,8 +12,10 @@ import Observation
 @Observable
 final class LoginViewModel {
     
+    
     var email = ""
     var password = ""
+    var authenticatedUser: AuthUser?
     
     // MARK: - UISate
     var isLoading = false
@@ -29,11 +31,17 @@ final class LoginViewModel {
     // MARK: - Dependences
     private let authService: AuthServiceProtocol
     private let googleService: GoogleAuthServiceProtocol
+    private let facebookService: FacebookAuthService
     
     // MARK: - Init
-    init(authService: AuthServiceProtocol = FirebaseAuthService(), googleService: GoogleAuthServiceProtocol = GoogleAuthService()) {
+    init(
+        authService: AuthServiceProtocol,
+        googleService: GoogleAuthServiceProtocol,
+        facebookService: FacebookAuthService
+    ) {
         self.authService = authService
         self.googleService = googleService
+        self.facebookService = facebookService
     }
     
     
@@ -54,8 +62,8 @@ final class LoginViewModel {
                 password: password
             )
             
+            authenticatedUser = user
             isSuccess = true
-            print(user)
         } catch {
             errorMessage = error.localizedDescription
         }
@@ -73,12 +81,32 @@ final class LoginViewModel {
         do {
             let user = try await googleService.signIn()
             
+            authenticatedUser = user
             isSuccess = true
-            print(user)
+            
         } catch {
             errorMessage = error.localizedDescription
         }
 
+    }
+    
+    func loginWithFacebook() async {
+        isSuccess = false
+        errorMessage = nil
+        isLoading = true
+        
+        defer {
+            isLoading = false
+        }
+        
+        do {
+            let user = try await facebookService.signIn()
+            
+            authenticatedUser = user
+            isSuccess = true
+        } catch {
+            errorMessage = error.localizedDescription
+        }
     }
     
 }

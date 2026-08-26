@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct AuthUser {
+struct AuthUser: Hashable {
     let id: String
     let email: String?
     let name: String?

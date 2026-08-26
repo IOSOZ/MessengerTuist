@@ -27,6 +27,7 @@ final class GoogleAuthService: GoogleAuthServiceProtocol {
         
         let result = try await GIDSignIn.sharedInstance.signIn(withPresenting: viewController)
         
+        
         let user = result.user
         
         guard let idToken = user.idToken?.tokenString
@@ -38,17 +39,12 @@ final class GoogleAuthService: GoogleAuthServiceProtocol {
         
         let authResult = try await Auth.auth().signIn(with: credential)
         
-        print(AuthUser(user: authResult.user))
         
         return AuthUser(user: authResult.user)
         
-        
-        
     }
     
-    func handle(url: URL) -> Bool {
-        GIDSignIn.sharedInstance.handle(url)
-    }
+    
     
     @MainActor
     private func getPresentingViewController() -> UIViewController? {

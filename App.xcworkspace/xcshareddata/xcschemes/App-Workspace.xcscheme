@@ -98,6 +98,48 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
+               BlueprintIdentifier = "C13FFAB36B6BA96BA32DA747"
+               BuildableName = "FacebookAEM.framework"
+               BlueprintName = "FacebookAEM"
+               ReferencedContainer = "container:Tuist/.build/tuist-derived/Projects/Facebook/Facebook.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "39921C5D6FA048C4FDBA58F9"
+               BuildableName = "FacebookCore.framework"
+               BlueprintName = "FacebookCore"
+               ReferencedContainer = "container:Tuist/.build/tuist-derived/Projects/Facebook/Facebook.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "DE5C47597597D08D1BE77EF0"
+               BuildableName = "FacebookLogin.framework"
+               BlueprintName = "FacebookLogin"
+               ReferencedContainer = "container:Tuist/.build/tuist-derived/Projects/Facebook/Facebook.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
                BlueprintIdentifier = "769B28412864CE639D5C8BFF"
                BuildableName = "Firebase.framework"
                BlueprintName = "Firebase"
@@ -210,62 +252,6 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "FFF917D7623154514D821FED"
-               BuildableName = "Firebase_FirebaseAuth.bundle"
-               BlueprintName = "Firebase_FirebaseAuth"
-               ReferencedContainer = "container:Tuist/.build/tuist-derived/Projects/Firebase/Firebase.xcodeproj">
-            </BuildableReference>
-         </BuildActionEntry>
-         <BuildActionEntry
-            buildForTesting = "YES"
-            buildForRunning = "YES"
-            buildForProfiling = "YES"
-            buildForArchiving = "YES"
-            buildForAnalyzing = "YES">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "7669601E3503153E790457BC"
-               BuildableName = "Firebase_FirebaseCore.bundle"
-               BlueprintName = "Firebase_FirebaseCore"
-               ReferencedContainer = "container:Tuist/.build/tuist-derived/Projects/Firebase/Firebase.xcodeproj">
-            </BuildableReference>
-         </BuildActionEntry>
-         <BuildActionEntry
-            buildForTesting = "YES"
-            buildForRunning = "YES"
-            buildForProfiling = "YES"
-            buildForArchiving = "YES"
-            buildForAnalyzing = "YES">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "25010E3151BB4D447FB8116E"
-               BuildableName = "Firebase_FirebaseCoreExtension.bundle"
-               BlueprintName = "Firebase_FirebaseCoreExtension"
-               ReferencedContainer = "container:Tuist/.build/tuist-derived/Projects/Firebase/Firebase.xcodeproj">
-            </BuildableReference>
-         </BuildActionEntry>
-         <BuildActionEntry
-            buildForTesting = "YES"
-            buildForRunning = "YES"
-            buildForProfiling = "YES"
-            buildForArchiving = "YES"
-            buildForAnalyzing = "YES">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "C241B5678162C4E6FDA163B6"
-               BuildableName = "Firebase_FirebaseCoreInternal.bundle"
-               BlueprintName = "Firebase_FirebaseCoreInternal"
-               ReferencedContainer = "container:Tuist/.build/tuist-derived/Projects/Firebase/Firebase.xcodeproj">
-            </BuildableReference>
-         </BuildActionEntry>
-         <BuildActionEntry
-            buildForTesting = "YES"
-            buildForRunning = "YES"
-            buildForProfiling = "YES"
-            buildForArchiving = "YES"
-            buildForAnalyzing = "YES">
-            <BuildableReference
-               BuildableIdentifier = "primary"
                BlueprintIdentifier = "32C19A0DF01737DBD52FE614"
                BuildableName = "GTMAppAuth.framework"
                BlueprintName = "GTMAppAuth"
@@ -325,20 +311,6 @@
                BlueprintIdentifier = "5B392A7A1BBE994D531E7D63"
                BuildableName = "GoogleSignIn.framework"
                BlueprintName = "GoogleSignIn"
-               ReferencedContainer = "container:Tuist/.build/tuist-derived/Projects/GoogleSignIn/GoogleSignIn.xcodeproj">
-            </BuildableReference>
-         </BuildActionEntry>
-         <BuildActionEntry
-            buildForTesting = "YES"
-            buildForRunning = "YES"
-            buildForProfiling = "YES"
-            buildForArchiving = "YES"
-            buildForAnalyzing = "YES">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "905179B5C3C647BD32D1FE41"
-               BuildableName = "GoogleSignIn_GoogleSignIn.bundle"
-               BlueprintName = "GoogleSignIn_GoogleSignIn"
                ReferencedContainer = "container:Tuist/.build/tuist-derived/Projects/GoogleSignIn/GoogleSignIn.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -479,20 +451,6 @@
                BlueprintIdentifier = "B22ABE36A6D895B55C9E632E"
                BuildableName = "GoogleUtilities_GoogleUtilities_Logger.bundle"
                BlueprintName = "GoogleUtilities_GoogleUtilities_Logger"
-               ReferencedContainer = "container:Tuist/.build/tuist-derived/Projects/GoogleUtilities/GoogleUtilities.xcodeproj">
-            </BuildableReference>
-         </BuildActionEntry>
-         <BuildActionEntry
-            buildForTesting = "YES"
-            buildForRunning = "YES"
-            buildForProfiling = "YES"
-            buildForArchiving = "YES"
-            buildForAnalyzing = "YES">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "FDC06CD20EFD70DF403D5C02"
-               BuildableName = "GoogleUtilities_GoogleUtilities_NSData.bundle"
-               BlueprintName = "GoogleUtilities_GoogleUtilities_NSData"
                ReferencedContainer = "container:Tuist/.build/tuist-derived/Projects/GoogleUtilities/GoogleUtilities.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>

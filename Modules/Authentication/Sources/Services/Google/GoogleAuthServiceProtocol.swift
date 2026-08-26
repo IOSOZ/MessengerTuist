@@ -7,6 +7,6 @@
 
 import Foundation
 
-protocol GoogleAuthServiceProtocol: AuthURLHandling {
+protocol GoogleAuthServiceProtocol {
     func signIn() async throws -> AuthUser
 }

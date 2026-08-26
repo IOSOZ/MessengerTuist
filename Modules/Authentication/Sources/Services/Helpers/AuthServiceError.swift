@@ -11,4 +11,5 @@ enum AuthServiceError: Error {
     case presentationContextNotFound
     case userNotFound
     case missingIDToken
+    case loginCancelled
 }

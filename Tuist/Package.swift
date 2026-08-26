@@ -10,7 +10,16 @@ import PackageDescription
         // productTypes: ["Alamofire": .framework,]
         
         
-        productTypes: ["AppAuth": .framework]
+        productTypes: [
+            "FirebaseCore": .framework,
+            "FirebaseAuth": .framework,
+            "GoogleSignIn": .framework,
+            "AppAuth": .framework,
+            "FacebookCore": .framework,
+            "FacebookLogin": .framework,
+            
+            "GULNSData": .framework
+                      ]
     )
 #endif
 
@@ -19,6 +28,10 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/firebase/firebase-ios-sdk",
                  from: "12.18.0"),
-        .package(url: "https://github.com/google/GoogleSignIn-iOS", from: "9.2.0")
+        .package(url: "https://github.com/google/GoogleSignIn-iOS", from: "9.2.0"),
+        .package(
+            url: "https://github.com/facebook/facebook-ios-sdk",
+            from: "18.1.0"
+        )
     ]
 )

@@ -27,6 +27,9 @@
          location = "group:Tuist/.build/tuist-derived/Projects/AppCheck/AppCheck.xcodeproj">
       </FileRef>
       <FileRef
+         location = "group:Tuist/.build/tuist-derived/Projects/Facebook/Facebook.xcodeproj">
+      </FileRef>
+      <FileRef
          location = "group:Tuist/.build/tuist-derived/Projects/Firebase/Firebase.xcodeproj">
       </FileRef>
       <FileRef

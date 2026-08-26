@@ -11,14 +11,17 @@ import DesignSystem
 
 public struct LoginView: View {
     @Environment(\.theme) private var theme
-    @State private var viewModel = LoginViewModel()
+    @State private var viewModel: LoginViewModel
+    
+    let onLoginSuccess: (AuthUser) -> Void
     
     var textFieldState: TextFieldState {
         viewModel.isInputValid ? .normal : .error
     }
     
-    public init() {
-        
+    init(viewModel: LoginViewModel, onLoginSuccess: @escaping (AuthUser) -> Void) {
+        self.viewModel = viewModel
+        self.onLoginSuccess = onLoginSuccess
     }
     
 
@@ -83,7 +86,7 @@ public struct LoginView: View {
                             icon: theme.icons.apple,
                             color: theme.colors.neutralDark.darkest,
                             action: {
-                                // handle apple sign-in
+                                
                             }
                         )
                         
@@ -91,7 +94,7 @@ public struct LoginView: View {
                             icon: theme.icons.facebook,
                             color: theme.colors.highlight.darkest,
                             action: {
-                                // handle facebook sign-in
+                                Task { await viewModel.loginWithFacebook()} 
                             }
                         )
                     }
@@ -104,9 +107,15 @@ public struct LoginView: View {
             .padding(.horizontal, Spacing.x4)
 
         }
+        
+        .onChange(of: viewModel.authenticatedUser) { _, user in
+            guard let user else { return }
+            
+            onLoginSuccess(user)
+        }
     }
 }
 
-#Preview {
-    LoginView()
-}
+//#Preview {
+//    LoginView { _ in }
+//}

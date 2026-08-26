@@ -13,7 +13,9 @@ let project = Project(
             buildableFolders: ["Sources", "Resources"],
             dependencies: [.project(target: "DesignSystem", path: "../DesignSystem"),
                            .external(name: "FirebaseAuth"),
-                           .external(name: "GoogleSignIn"),]
+                           .external(name: "GoogleSignIn"),
+                           .external(name: "FacebookLogin"),
+            ]
         )
     ]
 )
