@@ -27,6 +27,27 @@ public enum AvatarSize: CaseIterable {
     }
 }
 
+// MARK: - InteractiveInputSize
+public enum InteractiveInputSize: CaseIterable {
+    /// 16
+    case l
+    /// 24
+    case m
+    /// 32
+    case s
+    
+    public var value: CGFloat {
+        switch self {
+        case .l: return 16
+        case .m: return 24
+        case .s: return 32
+        }
+    }
+    
+    public var cornerRadius: CGFloat {
+        value / 4
+    }
+}
 
 // MARK: - Spacing
 public enum Spacing {

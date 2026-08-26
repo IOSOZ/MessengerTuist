@@ -10,4 +10,5 @@ import Foundation
 
 enum AuthRoute: Hashable {
     case userInfo(AuthUser)
+    case singUp
 }

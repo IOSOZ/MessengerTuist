@@ -52,6 +52,7 @@ public struct TextFieldView: View {
                 Text(title)
                     .font(theme.typography.h5)
                     .foregroundStyle(titleColor)
+                
             }
             HStack {
                 if kind == .secure && !isSecureTextVisible {
@@ -112,7 +113,7 @@ public struct TextFieldView: View {
     }
     
     private var titleColor: Color {
-        state == .unavailable ? theme.colors.neutralDark.lightest : theme.colors.neutralDark.dark
+        state == .unavailable ? theme.colors.neutralDark.lightest : theme.colors.neutralDark.darkest
     }
     
     private var textColor: Color {

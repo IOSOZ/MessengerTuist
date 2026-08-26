@@ -14,14 +14,16 @@ public struct LoginView: View {
     @State private var viewModel: LoginViewModel
     
     let onLoginSuccess: (AuthUser) -> Void
+    let onRegister: () -> Void
     
     var textFieldState: TextFieldState {
         viewModel.isInputValid ? .normal : .error
     }
     
-    init(viewModel: LoginViewModel, onLoginSuccess: @escaping (AuthUser) -> Void) {
+    init(viewModel: LoginViewModel, onLoginSuccess: @escaping (AuthUser) -> Void, onRegister: @escaping () -> Void) {
         self.viewModel = viewModel
         self.onLoginSuccess = onLoginSuccess
+        self.onRegister = onRegister
     }
     
 
@@ -59,7 +61,7 @@ public struct LoginView: View {
                         Text("Not a remember?")
                             .font(theme.typography.bodyS)
                         Button("Register now") {
-                            
+                            onRegister()
                         }
                         .font(theme.typography.buttonM)
                         Spacer()

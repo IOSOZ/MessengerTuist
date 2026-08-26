@@ -27,6 +27,10 @@ public final class AuthenticationAssembly {
             facebookService: facebookService
         )
         
-        return AuthFlowView(loginViewModel: loginViewModel)
+        let registerViewModel = RegisterViewModel(
+            authService: authService
+        )
+        
+        return AuthFlowView(loginViewModel: loginViewModel, registerViewModel: registerViewModel)
     }
 }

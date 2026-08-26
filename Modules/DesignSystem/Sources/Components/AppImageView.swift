@@ -37,13 +37,13 @@ public struct AppImageView: View {
         }
     }
 }
-
-#Preview {
-    VStack(spacing: 24) {
-        AppImageView(image: Image(.testAvatar))
-        
-        AppImageView(image: nil)
-           
-    }
-    .padding()
-}
+//
+//#Preview {
+//    VStack(spacing: 24) {
+//        AppImageView(image: Image(.testAvatar))
+//        
+//        AppImageView(image: nil)
+//           
+//    }
+//    .padding()
+//}

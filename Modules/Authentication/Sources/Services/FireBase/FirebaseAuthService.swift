@@ -20,8 +20,8 @@ final class FirebaseAuthService: AuthServiceProtocol {
         changeRequest.displayName = name
         
         try await changeRequest.commitChanges()
-        
-        return AuthUser(user: user)
+    
+        return try await signIn(email: email, password: password)
     }
     
     func signIn(email: String, password: String) async throws -> AuthUser {
@@ -42,7 +42,6 @@ final class FirebaseAuthService: AuthServiceProtocol {
         
         let authUser = AuthUser(user: user)
         return authUser
-        
     }
 }
 
